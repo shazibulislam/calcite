@@ -41,7 +41,7 @@ pluginManagement {
         idv("org.nosphere.apache.rat")
         idv("org.owasp.dependencycheck")
         idv("org.sonarqube")
-        kotlin("jvm") version "kotlin".v()
+        2.3.10("jvm") version "2.3.10".v()
     }
     if (extra.has("enableMavenLocal") && extra["enableMavenLocal"].toString().ifBlank { "true" }.toBoolean()) {
         repositories {
